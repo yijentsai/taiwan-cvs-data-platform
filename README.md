@@ -2,7 +2,8 @@
 
 An end-to-end data pipeline that collects Taiwan's convenience store branch registrations and district population data, models them with dbt, and visualizes store density and brand trends in Tableau Public.
 
-**Dashboard:** [View on Tableau Public](貼上網址)
+**Dashboard:** [View on Tableau Public](https://public.tableau.com/views/Taiwan_Convenience_Store_Dashboard/TaiwanConvenienceStoreMarketDashboard)
+
 
 ## Business Questions
 
