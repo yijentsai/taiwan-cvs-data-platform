@@ -57,17 +57,3 @@ python load_raw.py
 docker compose run --rm dbt build
 python export_to_sheets.py
 ```
-
-Create a `.env` file with `POSTGRES_PASSWORD`, `GOOGLE_SHEET_ID` and `GOOGLE_CREDENTIALS_PATH`. Do not commit it or the Google service account key.
-
-## Data Limitations
-
-- Registration data shows branches registered, not confirmed open stores; closures are not always reflected.
-- Density is based on registered residents, so small districts can show volatile ratios.
-- PX Mart is a supermarket, included for comparison.
-
-## Future Improvements
-
-- Monthly refresh with GitHub Actions and a Postgres service container
-- District-level map using GeoJSON
-- Business insights and analysis write-up
