@@ -416,10 +416,3 @@ The resulting datasets are exported to Google Sheets for consumption by Tableau 
 | GitHub Actions | Automate model validation and regression testing |
 | Cloud Deployment | Evaluate deployment using AWS-managed infrastructure |
 
-## Author
-
-**Yi-Jen Tsai (Melody)**
-
-Data Engineer | SQL · Python · Data Modeling · Business Intelligence
-
- [Tableau Dashboard](https://public.tableau.com/views/Taiwan_Convenience_Store_Dashboard/TaiwanConvenienceStoreMarketDashboard)
