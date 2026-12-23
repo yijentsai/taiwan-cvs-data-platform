@@ -1,0 +1,40 @@
+version: 2
+
+models:
+  - name: dim_branch
+    columns:
+      - name: branch_id
+        data_tests:
+          - unique
+          - not_null
+      - name: district
+        data_tests:
+          - not_null:
+              config:
+                severity: warn
+      - name: district_source
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['address', 'road', 'unknown']
+
+  - name: mart_store_density_by_city
+    columns:
+      - name: city
+        data_tests:
+          - not_null
+      - name: stores_per_10k
+        data_tests:
+          - not_null
+      - name: city_code
+        data_tests:
+          - not_null
+
+  - name: mart_store_density_by_district
+    columns:
+      - name: city_district
+        data_tests:
+          - not_null
+      - name: stores_per_10k
+        data_tests:
+          - not_null

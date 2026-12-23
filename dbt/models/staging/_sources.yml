@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: cvs_branch
+        description: "Branch registration data of Taiwan's top 5 convenience store and supermarket chains. Source: Administration of Commerce, Ministry of Economic Affairs (data.gov.tw). Updated monthly."
+      - name: population_district
+        description: "Population and area by district. Source: Ministry of the Interior (ris.gov.tw)."
+      - name: road_district
+        description: "Road names by district. Source: Ministry of the Interior (ris.gov.tw)."

@@ -1,0 +1,37 @@
+version: 2
+
+models:
+  - name: stg_cvs_branch
+    description: "Cleaned branch registration data with English brand and status labels, ROC dates converted to dates, and city names standardized."
+    columns:
+      - name: branch_id
+        description: "Branch unified business number. 8 digits, leading zeros kept."
+        data_tests:
+          - unique
+          - not_null
+
+      - name: brand
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['7-ELEVEN', 'FamilyMart', 'Hi-Life', 'OK Mart', 'PX Mart']
+
+      - name: status_name
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Active', 'Suspended', 'Dissolved', 'Revoked']
+
+      - name: city
+        description: "Standardized city or county, mapped to Taiwan's current 22 administrative divisions."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['臺北市', '新北市', '桃園市', '臺中市', '臺南市', '高雄市',
+                         '基隆市', '新竹市', '嘉義市', '新竹縣', '苗栗縣', '彰化縣',
+                         '南投縣', '雲林縣', '嘉義縣', '屏東縣', '宜蘭縣', '花蓮縣',
+                         '臺東縣', '澎湖縣', '金門縣', '連江縣']
+              config:
+                severity: warn
