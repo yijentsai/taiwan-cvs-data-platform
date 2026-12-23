@@ -422,4 +422,4 @@ The resulting datasets are exported to Google Sheets for consumption by Tableau 
 
 Data Engineer | SQL · Python · Data Modeling · Business Intelligence
 
-[GitHub](https://github.com/Melody-boop-gif) · [Tableau Dashboard](https://public.tableau.com/views/Taiwan_Convenience_Store_Dashboard/TaiwanConvenienceStoreMarketDashboard)
+ [Tableau Dashboard](https://public.tableau.com/views/Taiwan_Convenience_Store_Dashboard/TaiwanConvenienceStoreMarketDashboard)
