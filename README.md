@@ -4,15 +4,6 @@ An end-to-end data pipeline that integrates government business registration rec
 
 The platform consolidates multiple public datasets into a PostgreSQL data warehouse, applies modular transformations and data quality tests using dbt, and delivers analytics-ready datasets to Tableau Public through the Google Sheets API.
 
-[![Tableau Dashboard](https://img.shields.io/badge/Tableau-Interactive_Dashboard-337553?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/views/Taiwan_Convenience_Store_Dashboard/TaiwanConvenienceStoreMarketDashboard)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=flat&logo=googlesheets&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
-
 ## Dashboard Preview
 
 [![Taiwan Convenience Store Dashboard](docs/images/dashboard.png)](https://public.tableau.com/views/Taiwan_Convenience_Store_Dashboard/TaiwanConvenienceStoreMarketDashboard)
