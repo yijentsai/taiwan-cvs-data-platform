@@ -119,32 +119,13 @@ These inconsistencies make direct joins between branch registrations and populat
 | 臺中縣 | 臺中市 | Administrative restructuring |
 | 桃園縣 | 桃園市 | Administrative restructuring |
 
-#### District matching strategy
+### Geographic Data Standardization
 
-A two-stage geographic resolution process was implemented.
+- Normalized inconsistent address formats and legacy administrative names.
+- Resolved districts using address parsing and government road reference data.
+- Achieved approximately 98.35% district identification coverage.
 
-```mermaid
-flowchart TD
-    A[Raw Branch Address] --> B[Normalize Address]
-    B --> C{District Identified?}
-    C -->|Yes| D[Direct Address Match]
-    C -->|No| E[Road Reference Lookup]
-    E --> F{District Resolved?}
-    F -->|Yes| G[Road Name Match]
-    F -->|No| H[Unknown District]
-    D --> I[Branch Dimension]
-    G --> I
-    H --> I
 
-    style D fill:#E5F3E8,stroke:#337553,color:#222
-    style G fill:#E5F3E8,stroke:#337553,color:#222
-    style H fill:#FFF0DE,stroke:#E69F36,color:#222
-    style I fill:#337553,stroke:#337553,color:#FFF
-```
-
-Unresolved records are retained and classified as unknown to preserve record counts and make geographic data quality measurable.
-
-**Result:** Approximately 98.35% of branch records were successfully assigned to a district.
 
 ### 2. Preventing Population Denominator Bias
 
