@@ -93,9 +93,9 @@ flowchart TD
 
 ### Why I Chose These Tools
 
-**PostgreSQL:** The data is small, so one database is enough. A big data tool like Spark is not needed.
+**PostgreSQL:** The data is small, so one database is enough.
 
-**dbt:** Python only loads the data. All the cleaning rules are in SQL, so they are easy to read and change.
+**dbt:**  Python handles data loading, while dbt handles data transformation using SQL. This makes the cleaning rules easier to read, maintain.
 
 **Google Sheets:** My database runs on my own computer, and Tableau Public cannot connect to it. Google Sheets is a free way to share the final tables.
 
