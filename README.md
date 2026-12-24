@@ -37,7 +37,6 @@ The dashboard supports three primary business questions:
 - **Regional distribution** — Taipei City has 7.61 registered branches per 10,000 residents, approximately 29% above the national average of 5.89.
 - **Population effects** — Lienchiang County records the highest branch density at 11.01 per 10,000 residents. Its relatively small population makes the metric sensitive to changes in branch counts.
 
-These findings provide a starting point for regional market research. Further evaluation of expansion opportunities would require additional indicators such as consumer spending, foot traffic, and commercial rental costs.
 
 ## System Architecture
 
