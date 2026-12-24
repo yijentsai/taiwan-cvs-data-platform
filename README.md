@@ -101,12 +101,12 @@ flowchart TD
 
 ## Data Tables
 
-| Table | One row is | What it shows |
+| Table | What it shows |
 |---|---|
-| `dim_branch` | Cleaned store data with its district |
-| `mart_store_density_by_city` | Stores per 10,000 people |
-| `mart_store_density_by_district`  | Stores per 10,000 people |
-| `mart_branch_openings_by_year`  | New stores each year, and how many are still active |
+| `dim_branch` | Cleaned data for each store, with its district |
+| `mart_store_density_by_city` | Stores per 10,000 people, by city and brand |
+| `mart_store_density_by_district` | Stores per 10,000 people, by district and brand |
+| `mart_branch_openings_by_year` | New stores each year and how many are still active, by city and brand |
 
 ## Problems I Solved
 
