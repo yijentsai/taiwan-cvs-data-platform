@@ -380,14 +380,3 @@ python export_to_sheets.py
 
 The resulting datasets are exported to Google Sheets for consumption by Tableau Public.
 
-## Future Improvements
-
-| Enhancement | Objective |
-|---|---|
-| Historical Snapshots | Track monthly changes in branch registration status |
-| Incremental Loading | Reduce unnecessary full-table reloads |
-| Apache Airflow | Automate pipeline scheduling, dependencies and retries |
-| ETL Monitoring | Track execution times, row counts and pipeline failures |
-| GitHub Actions | Automate model validation and regression testing |
-| Cloud Deployment | Evaluate deployment using AWS-managed infrastructure |
-
