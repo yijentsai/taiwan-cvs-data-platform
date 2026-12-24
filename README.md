@@ -101,7 +101,7 @@ Transformation logic is separated from Python ingestion scripts. This allows bus
 
 Aggregated datasets are exported through the Google Sheets API, allowing Tableau Public to consume analytical results without requiring direct access to the local PostgreSQL instance.
 
-## Engineering Challenges & Solutions
+## Data Transformation
 
 ### 1. Geographic Data Resolution
 
