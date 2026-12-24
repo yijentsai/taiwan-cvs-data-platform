@@ -5,11 +5,11 @@ import urllib.request
 
 import pandas as pd
 from dotenv import load_dotenv
-from sqlalchemy import create_engine, text
+from sqlalchemy import create_engine, inspect, text
 from sqlalchemy.engine import URL
 
 YEAR = "114"
-BASE_URL = f"https://www.ris.gov.tw/rs-opendata/api/v1/datastore/ODRP049/{YEAR}"
+BASE_URL = f"https://www.ris.gov.tw/rs-opendata/api/v1/datastore/ODRP048/{YEAR}"
 
 load_dotenv()
 
@@ -56,17 +56,21 @@ if len(df) != total_size:
 
 df["load_date"] = pd.Timestamp.today().strftime("%Y-%m-%d")
 
+# 表已存在就清空再寫入，不刪表，這樣 dbt 的 view 不會擋住更新
 with engine.begin() as conn:
     conn.execute(text("CREATE SCHEMA IF NOT EXISTS raw"))
 
-df.to_sql(
-    name="road_district",
-    con=engine,
-    schema="raw",
-    if_exists="replace",
-    index=False,
-    method="multi",
-    chunksize=1000,
-)
+    if inspect(conn).has_table("population_district", schema="raw"):
+        conn.execute(text("TRUNCATE TABLE raw.population_district"))
+
+    df.to_sql(
+        name="population_district",
+        con=conn,
+        schema="raw",
+        if_exists="append",
+        index=False,
+        method="multi",
+        chunksize=1000,
+    )
 
 print("寫入完成：", len(df), "列")

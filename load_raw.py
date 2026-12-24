@@ -1,7 +1,7 @@
 import os
 import pandas as pd
 from dotenv import load_dotenv
-from sqlalchemy import create_engine, text
+from sqlalchemy import create_engine, inspect, text
 from sqlalchemy.engine import URL
 
 load_dotenv()
@@ -31,17 +31,21 @@ df = pd.read_csv("cvs_branch.csv", dtype=str, encoding="utf-8-sig")
 df = df.rename(columns=column_map)
 df["load_date"] = pd.Timestamp.today().strftime("%Y-%m-%d")
 
+# 表已存在就清空再寫入，不刪表，這樣 dbt 的 view 不會擋住更新
 with engine.begin() as conn:
     conn.execute(text("CREATE SCHEMA IF NOT EXISTS raw"))
 
-df.to_sql(
-    name="cvs_branch",
-    con=engine,
-    schema="raw",
-    if_exists="replace",
-    index=False,
-    method="multi",
-    chunksize=1000,
-)
+    if inspect(conn).has_table("cvs_branch", schema="raw"):
+        conn.execute(text("TRUNCATE TABLE raw.cvs_branch"))
+
+    df.to_sql(
+        name="cvs_branch",
+        con=conn,
+        schema="raw",
+        if_exists="append",
+        index=False,
+        method="multi",
+        chunksize=1000,
+    )
 
 print("寫入完成：", len(df), "列")
