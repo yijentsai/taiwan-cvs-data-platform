@@ -8,24 +8,9 @@ The platform consolidates multiple public datasets into a PostgreSQL data wareho
 
 [![Taiwan Convenience Store Dashboard](docs/images/dashboard.png)](https://public.tableau.com/views/Taiwan_Convenience_Store_Dashboard/TaiwanConvenienceStoreMarketDashboard)
 
-## Project Highlights
 
-| Metric | Result |
-|---|---:|
-| Branch registration records processed | 22,846 |
-| Active registered branches | 13,730 |
-| Retail chains covered | 5 |
-| Cities and counties covered | 22 |
-| District identification rate | ~98.35% |
-| Registered branches per 10,000 residents | 5.89 |
 
-## Business Context
-
-Comparing retail networks using branch counts alone can lead to misleading conclusions, particularly across regions with different population sizes.
-
-This project combines business registration records with population data to provide a consistent basis for evaluating regional coverage, brand concentration, and historical registration trends.
-
-The dashboard supports three primary business questions:
+## The dashboard supports three primary business questions:
 
 - How does branch density vary across Taiwan after adjusting for population?
 - How concentrated is the distribution of registered branches among major retail chains?
