@@ -10,9 +10,9 @@ The platform consolidates multiple public datasets into a PostgreSQL data wareho
 
 ## Business Questions
 
-- How does branch density vary across Taiwan after adjusting for population?
-- How concentrated is the distribution of registered branches among major retail chains?
-- How have branch registrations changed over time?
+- Which cities have the most stores for their population?
+- How big is each brand's share of the market?
+- How has the number of new stores changed over the years?
 
 ## Key Findings
 
